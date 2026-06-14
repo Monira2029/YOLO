@@ -1,0 +1,14 @@
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+
+
+---
+
+## ⚠️ 2 Critical Things the Other Person Needs
+
+When your teacher or classmate clones your repository, remind them of these two factors:
+
+> 1. **Hardware Requirement:** Their computer **must have a working webcam**. Because the code looks for `cv2.VideoCapture(0)`, it will throw an error if no built-in or USB camera is detected.
+> 2. **Initial Internet Access:** The very first time they execute `python app.py`, the script will automatically pause for a few seconds to download the `yolov8n.pt` weights file (~6MB) directly from Ultralytics servers. After that first run, it can run completely offline.
+
+By spending just two minutes setting up these files, your GitHub upload will change from a simple script into a legitimate, production-grade open-source project that anyone can reproduce with a single terminal command.
